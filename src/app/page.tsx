@@ -3,7 +3,7 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 
 export const metadata = {
   title: "Jubiliants Software Solutions | Custom Software, Enterprise Apps & AI Solutions",
-  description: "Jubiliants builds custom software, enterprise applications, mobile apps, ERP systems, and AI solutions for businesses across industries. 300+ projects, 200+ customers since 2015.",
+  description: "Jubiliants builds custom software, enterprise applications, mobile apps, ERP systems, and AI solutions for businesses across industries. 400+ projects, 200+ customers since 2015.",
 };
 
 /* ── Enterprise Dashboard Hero Composition ───────────── */
@@ -50,7 +50,7 @@ const HeroDashboard = () => (
         {/* Top KPI strip */}
         {[
           {label:"Revenue",val:"₹4.2Cr",sub:"▲ 18.4%",sc:"#22C55E",x:80},
-          {label:"Projects",val:"300+",sub:"▲ 12.0%",sc:"#22C55E",x:192},
+          {label:"Projects",val:"400+",sub:"▲ 12.0%",sc:"#22C55E",x:192},
           {label:"Users",val:"12,841",sub:"▲ 6.2%",sc:"#22C55E",x:304},
         ].map(k=>(
           <g key={k.x}>
@@ -210,7 +210,7 @@ const services = [
 ];
 
 const stats = [
-  {num:"300+",label:"Projects Delivered",sub:"Across 8 industries"},
+  {num:"400+",label:"Projects Delivered",sub:"Across 8 industries"},
   {num:"200+",label:"Customers Served",sub:"Globally"},
   {num:"10+",label:"Years of Experience",sub:"Since 2015"},
   {num:"95%",label:"Client Retention",sub:"Repeat & referral"},
@@ -283,7 +283,7 @@ export default function Home() {
                 <Link href="/case-studies" className="btn btn-secondary btn-lg">View Case Studies</Link>
               </div>
               <div style={{display:"flex",gap:"2rem",paddingTop:"1.75rem",borderTop:"1px solid var(--border)"}}>
-                {[["300+","Projects"],["200+","Clients"],["10+","Years"]].map(([n,l])=>(
+                {[["400+","Projects"],["200+","Clients"],["10+","Years"]].map(([n,l])=>(
                   <div key={l}>
                     <div style={{fontFamily:"var(--font-heading)",fontWeight:600,fontSize:"1.375rem",color:"var(--text-1)",lineHeight:1}}>{n}</div>
                     <div style={{fontSize:"0.75rem",color:"var(--text-4)",marginTop:"0.25rem"}}>{l}</div>

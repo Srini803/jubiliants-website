@@ -101,7 +101,7 @@ export default function CaseStudies() {
         <div className="wrap">
           <RevealOnScroll>
             <StatCallout stats={[
-              { val: "300+", label: "Projects Delivered", sub: "Across 8 industries globally" },
+              { val: "400+", label: "Projects Delivered", sub: "Across 8 industries globally" },
               { val: "58%", label: "Avg Efficiency Gain", sub: "Across all client deployments" },
               { val: "₹180Cr+", label: "Business Value Created", sub: "Estimated client outcomes" },
               { val: "95%", label: "Client Retention", sub: "Customers who return for more work" },

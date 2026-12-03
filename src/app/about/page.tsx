@@ -5,7 +5,7 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 
 export const metadata = {
   title: "About Jubiliants | Custom Software & AI Company | Hyderabad, India",
-  description: "Jubiliants Software Solutions — founded in Hyderabad in 2015. Custom software development, enterprise applications, and AI solutions. 200+ customers, 300+ projects globally.",
+  description: "Jubiliants Software Solutions — founded in Hyderabad in 2015. Custom software development, enterprise applications, and AI solutions. 200+ customers, 400+ projects globally.",
 };
 
 /* ── Global Delivery & Team Visual ─────────────────────
@@ -18,7 +18,7 @@ const timeline = [
   {year:"2019",title:"First international projects",desc:"Delivered projects for clients in the UK, UAE, and Singapore. Reached the milestone of 100 projects completed."},
   {year:"2021",title:"Mobile centre of excellence",desc:"Built a dedicated mobile development team. Launched flagship iOS and Android apps for three major education and healthcare clients."},
   {year:"2023",title:"AI & automation practice launched",desc:"Invested in building a formal AI practice. Deployed our first Agentic AI system — a customer service agent handling 65% of tickets autonomously."},
-  {year:"2025",title:"300+ projects, 200+ customers",desc:"A team of 80+ engineers, AI specialists, and consultants. Serving clients across India, UK, UAE, Singapore, and the US."},
+  {year:"2025",title:"400+ projects, 200+ customers",desc:"A team of 80+ engineers, AI specialists, and consultants. Serving clients across India, UK, UAE, Singapore, and the US."},
 ];
 
 const values = [
@@ -81,13 +81,13 @@ export default function About() {
                 <div style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                   <p className="t-body">Jubiliants was founded by Pavan Rudraraju in 2015, after a decade leading technology programmes at large enterprises. He saw the same pattern repeatedly: businesses paying for expensive, inflexible software that didn't actually fit how their teams worked.</p>
                   <p className="t-body">The original idea was simple — build a firm that thinks about business outcomes first, and technology second. That principle has guided every hiring decision, every architecture choice, and every client conversation since.</p>
-                  <p className="t-body">Today, we're a team of 80+ engineers, AI specialists, designers, and project managers. We've delivered 300+ projects across healthcare, manufacturing, education, logistics, and financial services — and 95% of our customers stay with us for additional work.</p>
+                  <p className="t-body">Today, we're a team of 80+ engineers, AI specialists, designers, and project managers. We've delivered 400+ projects across healthcare, manufacturing, education, logistics, and financial services — and 95% of our customers stay with us for additional work.</p>
                 </div>
               </div>
             </RevealOnScroll>
             <RevealOnScroll delay={150}>
               <div style={{display:"grid",gap:"1rem"}}>
-                {[["80+","Engineers & specialists"],["300+","Projects delivered"],["200+","Active customers"],["10","Years of experience"],["8","Industries served"],["95%","Client retention rate"]].map(([n,l])=>(
+                {[["80+","Engineers & specialists"],["400+","Projects delivered"],["200+","Active customers"],["10","Years of experience"],["8","Industries served"],["95%","Client retention rate"]].map(([n,l])=>(
                   <div key={l} className="card-flat" style={{padding:"1.25rem",textAlign:"center"}}>
                     <div style={{fontFamily:"var(--font-heading)",fontWeight:700,fontSize:"1.75rem",color:"var(--text-1)",letterSpacing:"-0.01em",lineHeight:1}}>{n}</div>
                     <div style={{fontSize:"0.75rem",color:"var(--text-4)",marginTop:"0.375rem",lineHeight:1.4}}>{l}</div>

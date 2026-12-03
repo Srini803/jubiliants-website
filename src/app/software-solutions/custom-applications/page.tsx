@@ -5,7 +5,7 @@ import { CustomAppsVisual, ComparisonTable, TechStackGrid, StatCallout } from "@
 
 export const metadata = {
   title: "Custom Application Development | Enterprise Software | Jubiliants",
-  description: "Custom web and mobile application development: enterprise portals, CRM, ERP, healthcare platforms, education systems, and logistics software. 300+ applications delivered since 2015.",
+  description: "Custom web and mobile application development: enterprise portals, CRM, ERP, healthcare platforms, education systems, and logistics software. 400+ applications delivered since 2015.",
 };
 
 const appCategories = [
@@ -44,7 +44,7 @@ export default function CustomApplications() {
                 <Link href="/case-studies" className="btn btn-secondary">View Case Studies</Link>
               </div>
               <div style={{ padding: "0.875rem", background: "rgba(41,171,226,0.08)", border: "1px solid rgba(27,117,187,.3)", borderRadius: "8px", fontSize: "0.8125rem", color: "#1B75BB" }}>
-                ✓ 300+ custom applications delivered across 8 industries since 2015
+                ✓ 400+ custom applications delivered across 8 industries since 2015
               </div>
             </div>
             <div className="hidden lg:flex hero-visual-col"><CustomAppsVisual /></div>
@@ -57,7 +57,7 @@ export default function CustomApplications() {
         <div className="wrap">
           <RevealOnScroll>
             <StatCallout stats={[
-              { val: "300+", label: "Applications Delivered", sub: "Web, mobile, and enterprise" },
+              { val: "400+", label: "Applications Delivered", sub: "Web, mobile, and enterprise" },
               { val: "200+", label: "Active Customers", sub: "Across India and globally" },
               { val: "99.7%", label: "Average SLA Uptime", sub: "Production systems" },
               { val: "95%", label: "Client Retention", sub: "Customers who return for more" },

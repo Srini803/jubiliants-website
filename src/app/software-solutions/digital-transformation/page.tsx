@@ -5,7 +5,7 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 
 export const metadata = {
   title: "Digital Transformation Services | Jubiliants Software Solutions",
-  description: "End-to-end digital transformation: legacy modernisation, process digitisation, cloud adoption, and AI integration. 10+ years experience, 300+ projects.",
+  description: "End-to-end digital transformation: legacy modernisation, process digitisation, cloud adoption, and AI integration. 10+ years experience, 400+ projects.",
 };
 
 /* ── Enterprise Transformation Journey Visual ───────────
@@ -39,7 +39,7 @@ export default function DigitalTransformation() {
               </div>
               {/* Quick proof points */}
               <div style={{display:"grid",gap:"0.75rem",marginTop:"2rem"}}>
-                {[["300+","Projects delivered"],["10+","Years experience"],["60%","Avg efficiency gain"],["95%","Client retention"]].map(([n,l])=>(
+                {[["400+","Projects delivered"],["10+","Years experience"],["60%","Avg efficiency gain"],["95%","Client retention"]].map(([n,l])=>(
                   <div key={l} style={{padding:"0.875rem",background:"var(--bg-raised)",borderRadius:"8px",border:"1px solid var(--border)"}}>
                     <div style={{fontFamily:"var(--font-heading)",fontWeight:600,fontSize:"1.25rem",color:"var(--text-1)",lineHeight:1}}>{n}</div>
                     <div style={{fontSize:"0.75rem",color:"var(--text-4)",marginTop:"0.25rem"}}>{l}</div>

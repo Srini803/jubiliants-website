@@ -5,7 +5,7 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 
 export const metadata = {
   title: "Custom Software Development | Enterprise Applications | Jubiliants",
-  description: "Jubiliants builds custom enterprise software including web apps, CRM, ERP, portals, and workflow automation. 300+ projects delivered. Get a free consultation.",
+  description: "Jubiliants builds custom enterprise software including web apps, CRM, ERP, portals, and workflow automation. 400+ projects delivered. Get a free consultation.",
 };
 
 const solutions = [
@@ -40,7 +40,7 @@ export default function CustomSoftwareDevelopment() {
                 <Link href="/case-studies" className="btn btn-secondary">View Case Studies</Link>
               </div>
               <div style={{ padding: "0.875rem", background: "rgba(41,171,226,0.08)", border: "1px solid rgba(27,117,187,.3)", borderRadius: "8px", fontSize: "0.8125rem", color: "#1B75BB" }}>
-                ✓ 300+ enterprise applications delivered since 2015
+                ✓ 400+ enterprise applications delivered since 2015
               </div>
             </div>
             <div className="hidden lg:flex hero-visual-col"><CustomSWArchVisual /></div>
@@ -145,7 +145,7 @@ export default function CustomSoftwareDevelopment() {
             <RevealOnScroll delay={150}>
               <div style={{display:"flex",flexDirection:"column",gap:"1rem"}}>
                 {[
-                  { metric: "300+", label: "Custom applications delivered" },
+                  { metric: "400+", label: "Custom applications delivered" },
                   { metric: "60%", label: "Average reduction in manual process time" },
                   { metric: "10+", label: "Years of enterprise development experience" },
                   { metric: "4 hrs", label: "Average response time to support requests" },
@@ -179,7 +179,7 @@ export default function CustomSoftwareDevelopment() {
                   </div>
                   <div style={{fontFamily:"var(--font-heading)",fontWeight:700,fontSize:"0.9375rem",color:"var(--text-1)",marginBottom:"0.375rem"}}>Al Shirawi Equipment Co.</div>
                   <div style={{fontSize:"0.8125rem",fontWeight:600,color:"var(--blue-light)",marginBottom:"0.625rem"}}>35% improvement in engineer utilisation</div>
-                  <p style={{fontSize:"0.8125rem",color:"var(--text-3)",lineHeight:1.65}}>Built a custom field service management platform covering job scheduling, engineer dispatch, parts ordering, and digital job cards — replacing spreadsheets across 300+ field engineers.</p>
+                  <p style={{fontSize:"0.8125rem",color:"var(--text-3)",lineHeight:1.65}}>Built a custom field service management platform covering job scheduling, engineer dispatch, parts ordering, and digital job cards — replacing spreadsheets across 400+ field engineers.</p>
                 </div>
               </RevealOnScroll>
               <RevealOnScroll delay={70}>

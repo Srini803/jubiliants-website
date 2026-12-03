@@ -22,7 +22,7 @@ const whyJubiliants = [
   { icon: "🔗", name: "End-to-end delivery", desc: "Strategy → build → deploy → optimise — one team, full accountability", metric: "No handoff gaps" },
   { icon: "🏭", name: "Industry domain depth", desc: "AI specialists with experience in your specific sector and workflows", metric: "8 industries served" },
   { icon: "🔒", name: "Enterprise-grade safety", desc: "Hallucination guards, audit trails, access controls, and compliance built-in", metric: "SOC 2 design" },
-  { icon: "📊", name: "Proven track record", desc: "300+ technology projects, 200+ customers, 10+ years of delivery", metric: "95% retention rate" },
+  { icon: "📊", name: "Proven track record", desc: "400+ technology projects, 200+ customers, 10+ years of delivery", metric: "95% retention rate" },
   { icon: "🚀", name: "Speed to value", desc: "First AI prototype in 2–3 weeks, production deployment in 6–12 weeks", metric: "Fast ROI realisation" },
 ];
 

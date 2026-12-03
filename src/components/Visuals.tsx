@@ -1102,12 +1102,12 @@ export const CaseStudiesDashVisual = () => (
     <rect width="520" height="320" rx="12" fill="#253347" stroke="#3D5068" strokeWidth="1" />
     <rect width="520" height="36" rx="12" fill="#2D3D55" />
     <rect y="24" width="520" height="12" fill="#2D3D55" />
-    <text x="16" y="22" fontSize="11.1" fontWeight="600" fill="#8FD4F2" fontFamily="Inter,sans-serif">Project Outcomes — 300+ Delivered</text>
+    <text x="16" y="22" fontSize="11.1" fontWeight="600" fill="#8FD4F2" fontFamily="Inter,sans-serif">Project Outcomes — 400+ Delivered</text>
     <text x="390" y="22" fontSize="9.1" fill="#7A8EA8" fontFamily="Inter,sans-serif">FY 2015–2025</text>
 
     {/* Aggregate stats */}
     {[
-      { val: "300+", label: "Projects", x: 16 },
+      { val: "400+", label: "Projects", x: 16 },
       { val: "200+", label: "Customers", x: 120 },
       { val: "8", label: "Industries", x: 224 },
       { val: "95%", label: "Retention", x: 310 },
@@ -1581,7 +1581,7 @@ export const GlobalDeliveryVisual = () => (
     <rect x="314" y="300" width="312" height="164" rx="10" fill="#1D2D45" stroke="#3D5068" strokeWidth=".75"/>
     <text x="324" y="322" fontSize="13" fontWeight="600" fill="#CBD5E1" fontFamily="Inter,sans-serif">Delivery Track Record</text>
     {[
-      {icon:"🏆",label:"300+ Projects Delivered",  sub:"On time · On budget",         y:338},
+      {icon:"🏆",label:"400+ Projects Delivered",  sub:"On time · On budget",         y:338},
       {icon:"🌍",label:"5 Countries Active",        sub:"India · UK · UAE · SG · US",  y:376},
       {icon:"🏭",label:"8 Industries Served",       sub:"Deep domain expertise",        y:414},
       {icon:"⭐",label:"95% Client Retention",      sub:"Repeat & referral business",   y:452},
